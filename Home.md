@@ -1,0 +1,3 @@
+Prethodnih par nedelja sam radio oko projekta, danas sam okacio prvobitni kod, koji cu svakako nadogradjivati. U sledecih nekoliko dana, nedelja cu doradjivati kod  do kada vec bude rok da se preda. Interesovacu se oko dinamike, nekih kretanja, objekata...
+
+
