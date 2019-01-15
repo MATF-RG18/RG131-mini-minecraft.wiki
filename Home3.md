@@ -1,1 +1,1 @@
-U prethodnoj nedelji, odradio sam pravljenje oblika od kocki, pravio sam cirilicna slova, od kojih su neka: g,r,a,f,i,k,a... Samim tim sam zavrsio projekat.
+U prethodnoj nedelji, odradio sam pravljenje oblika od kocki, pravio sam cirilicna slova, od kojih su neka: g,r,a,f,i,k,a... Samim tim sam zavrsio projekat, u README.md je sve detaljno objasnjeno.
